@@ -36,6 +36,14 @@ Want it always-on? Put a one-liner in your CLAUDE.md / system prompt: *"Default 
 - **Signature phrasing** — swap in lines that fit your assistant's persona.
 - **Long-form delivery** — point it at your real depth channel (email, Notion, PDF, ticket).
 
+## Changes in 1.1
+
+- A length rule for replies that carry several items: one line each, at most five, decisions first.
+- Plain words: no ticket numbers, flag names or paths unless the reader needs them to act.
+- "Say otherwise, or I run with it" is limited to small, reversible choices.
+- "Handled." only after the result is checked.
+- The benchmark claim moved out of the skill description; it stays in this README.
+
 ## Safety by design
 
 Brevity is suspended for security warnings, destructive operations, and legal/financial caveats — those are always delivered in full. Exact numbers, paths, IDs, and verification output are never compressed.
